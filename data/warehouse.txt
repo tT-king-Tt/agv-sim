@@ -1,0 +1,20 @@
+# AGV warehouse map
+# N M
+6 7
+
+# id name x y
+S0 CHARGING 0 0
+S1 SHELF_A1 2 0
+S2 SHELF_A2 2 2
+S3 SHELF_B1 5 0
+S4 SHELF_B2 5 2
+S5 PACKING 7 2
+
+# edges: u v length (bidirectional)
+S0 S1 2
+S1 S2 2
+S1 S3 3
+S2 S4 3
+S3 S4 3
+S3 S5 2
+S4 S5 2
