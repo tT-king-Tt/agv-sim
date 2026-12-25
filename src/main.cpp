@@ -98,22 +98,23 @@ signed main()
         }
     }
      // 打印站点
-    cout << "Stations:\n";
-    for (int i = 0; i < (int)stations.size(); i++) {
-        cout << i << ": " << stations[i].id << " " << stations[i].name
-             << " (" << stations[i].x << ", " << stations[i].y << ")\n";
+    cout<<"Stations:\n";
+    for(int i=0;i<(int)stations.size();i++)
+    {
+        cout<<i<<": "<<stations[i].id<<" "<<stations[i].name<<" ("<<stations[i].x<<", "<<stations[i].y<<")\n";
     }
-
     // 打印邻接表
-    cout << "\nAdjacency:\n";
-    for (int i = 0; i < (int)stations.size(); i++) {
-        cout << stations[i].id << " ->";
-        for (int k = 0; k < (int)adj[i].size(); k++) {
-            Edge e = adj[i][k];
-            cout << " " << stations[e.to].id << "(" << e.weight << ")";
+    cout<<"\nAdjacency:\n";
+    for(int i=0;i<(int)stations.size();i++)
+    {
+        cout<<stations[i].id<<" ->";
+        for(int k=0;k<(int)adj[i].size();k++) 
+        {
+            Edge e=adj[i][k];
+            cout<<" "<<stations[e.to].id<<"("<<e.weight<<")";
         }
-        cout << "\n";
+        cout<<"\n";
     }
-    cout << "Stations: " << stations.size() << ", edges: " << edgeCount << "\n";
+    cout<<"Stations: "<<stations.size()<<", edges: "<<edgeCount<<"\n";
     return 0;
 }
